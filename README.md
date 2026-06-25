@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Web Development<br>🤖 AI Automation <br>🚀 SaaS <br>📈 Digital Marketing <br>👥 Team Management <br>🎯 Project Management <br>💼 Business Development<br>📝 Prompt Engineering <br>🇯🇵 Japanese (JLPT N5)<br>
+💻 Web Development<br>🤖 AI Automation <br>🚀 SaaS <br>📈 Digital Marketing <br>👥 Team Management <br>🎯 Project Management <br>💼 Business Development<br>📝 Prompt Engineering <br>🇯🇵 Japanese (JLPT N5)<br>😃 My Nick Name is Aditya <br>
 
 
 ## 🌐 Socials:
